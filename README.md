@@ -1,8 +1,6 @@
 # AGSS Implementation Using Apache Spark
 
-This project recreates the AGSS oversampling method using Apache Spark and evaluates its performance on the Kaggle Credit Card Fraud Detection dataset.
-
-Experiments include comparison of oversampling methods (ROS, SMOTE, ADASYN and AGSS), 10×2 nested cross-validation,
+This project recreates the AGSS oversampling method using Apache Spark and evaluates its performance on the Kaggle Credit Card Fraud Detection dataset. Experiments include comparison of oversampling methods (ROS, SMOTE, ADASYN and AGSS), 10×2 nested cross-validation,
 and runtime and performance comparison between Spark MLlib and scikit-learn.
 
 ## Running
